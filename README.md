@@ -55,6 +55,20 @@ sudo bash dns-guard-setup.sh off
 
 This removes everything it installed and puts Wi-Fi and Ethernet back on automatic DNS. If you had set other DNS servers by hand, enter them again.
 
+## How it's built
+
+Everything is in one file, `dns-guard-setup.sh`, but it isn't all shell. GitHub shows it as 100% Shell because it goes by the file type.
+
+- **Installer and guard:** shell script. The guard mostly runs commands that come with macOS, such as `networksetup`, so it doesn't need anything more.
+- **Menu bar app:** about 300 lines of Objective-C inside the same file. The installer compiles it on your Mac.
+
+Why it's done this way:
+
+- There's one file to download, read and run.
+- There's no prebuilt app to trust. What you read is what gets built.
+
+The tradeoffs are that it needs Apple's Command Line Tools, has no settings window, and mixes two languages in one file, which makes it harder to maintain.
+
 ## Good to know
 
 - It only manages network services named `Wi-Fi` and `Ethernet`. Other names are ignored.
