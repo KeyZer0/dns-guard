@@ -21,6 +21,10 @@ Running dnscrypt-proxy on a Mac means setting the DNS server to `127.0.0.1`. A m
 
 From the menu you can check now, restart dnscrypt-proxy, pause the guard and open the repair history. Restart, pause and resume ask for an administrator password.
 
+## Who it's for
+
+DNS Guard is for people who already run dnscrypt-proxy from Homebrew and want the DNS setting to stick. It doesn't install or configure dnscrypt-proxy, and it doesn't choose DNS servers for you.
+
 ## Requirements
 
 - macOS 13 or later
