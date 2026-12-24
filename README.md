@@ -60,7 +60,7 @@ This removes everything it installed and puts Wi-Fi and Ethernet back on automat
 
 ## Status
 
-This has had limited testing and hasn't been tried on every Mac or macOS version. It was written with AI assistance. Read the script before running it.
+This has had limited testing and hasn't been tried on every Mac or macOS version. It was written with Claude, Anthropic's AI assistant. Read the script before running it.
 
 ## License
 
